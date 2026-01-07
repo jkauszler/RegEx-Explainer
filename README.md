@@ -1,4 +1,8 @@
-# regex
+# Regex explainer
+
+A simple guide for teaching the basics of Regular Expressions.
+
+## Set Up
 
 To install dependencies:
 
